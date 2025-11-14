@@ -7,6 +7,7 @@ import Tech from "./components/Tech";
 import Works from "./components/Works";
 import Feedbacks from "./components/Feedbacks";
 import Contact from "./components/Contact";
+import Footer from "./components/Footer";
 import StarsCanvas from "./components/canvas/Stars";
 
 const App = () => {
@@ -26,6 +27,7 @@ const App = () => {
                     <Contact />
                     <StarsCanvas />
                 </div>
+                <Footer />
             </div>
         </BrowserRouter>
     );
